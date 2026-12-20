@@ -1,0 +1,59 @@
+module,title,print_pages,first_print_page,last_print_page,pages,chunks,words,bytes,duration_s,sha256,file
+frontmatter_frontmatter,"Front Matter (Title, InfoPage, Table of Contents, Licensing)",1-6,1,6,6,8,780,5625261,351.55,1e4a4a4f75d4f2eb2303f483a5e680cedaaf09bd6d30b630b6f9fc554a5a2e6e,frontmatter_frontmatter.mp3
+unit00_unit00_landing,0: Lab Safety Orientation,7,7,7,1,1,100,631341,39.43,bd2877af8c29a5cbef56567eaf71625725723309d46304112f94dcbd0df8ac0c,unit00_unit00_landing.mp3
+unit00_section_0_1,0.1: Lab Safety Videos,8-10,8,10,3,10,1045,5627565,351.7,b062a6f2c9397c4f0dab3c6a91428c5754f3163c2cc039a42bc32da6cef3c342,unit00_section_0_1.mp3
+unit00_section_0_2,0.2: Lab Safety Contract,11-12,11,12,2,7,715,3818157,238.61,5a5d0dabfa5860b3e2ebc691bacffda7c9928b78ef826bcee756ec212dc7034a,unit00_section_0_2.mp3
+unit00_section_0_3,0.3: Lab Safety Quiz,13-14,13,14,2,3,296,1507629,94.2,aae242715dc8affe9b5c5ef6f3975b8f5c75245b9348f91a6ce61f51ef37c696,unit00_section_0_3.mp3
+unit00_section_0_4,0.4: Additional Resources,15-17,15,17,3,4,349,2382381,148.87,3b08a9f2a7dad4ef2b0ab02cd0e712fc486ccfffa498f2e83468f77f17f4a831,unit00_section_0_4.mp3
+unit01_unit01_landing,1: Recrystallization,18,18,18,1,3,242,1469613,91.82,aade76d1f442f21cacd88f81e8326eb5eaf8999c70c8ac9af2861285d17bfaeb,unit01_unit01_landing.mp3
+unit01_section_1_1,1.1: Recrystallization - Experiment,19-20,19,20,2,7,714,3987501,249.19,d9831d3223f33e70774696b4cb4c0aeb1d1c54ac60b83746337620d2b57f70d0,unit01_section_1_1.mp3
+unit01_section_1_2,1.2: Recrystallization - Pre-lab,21,21,21,1,2,157,941229,58.8,7688abd904b032d52066d05c856fbadbdddacfc7a826b781ec01db12c979aaea,unit01_section_1_2.mp3
+unit01_section_1_3,1.3: Recrystallization - Data and Report,22-23,22,23,2,2,134,856365,53.5,0e690f7c1ea5fe869ef9cc9d02f4d2ee869635fb0682f1ac4aa16517aad04b91,unit01_section_1_3.mp3
+unit02_unit02_landing,2: Identification of an Unknown Using Simple Distillation,24,24,24,1,2,234,1302189,81.36,4237572a7bd4467dac67928ca0b7b79839ef5099df8c95e3456392254204555f,unit02_unit02_landing.mp3
+unit02_section_2_1,2.1: Identification of an Unknown - Experiment,25-26,25,26,2,5,491,2754093,172.1,63612a498e4155f7912118320d11816cd8b5d72ea6cc7b063b6c66e963c3aa6d,unit02_section_2_1.mp3
+unit02_section_2_2,2.2: Identification of an Unknown - Pre-lab,27,27,27,1,2,143,876333,54.74,cc886ca113742864a85719a0f8f3b6c41edc00e6f34e51dbcd6f3ee00506d064,unit02_section_2_2.mp3
+unit02_section_2_3,2.3: Identification of an Unknown - Data and Report,28,28,28,1,3,249,1404717,87.77,15c13d03d2801f533b24990ae733efbed0292cf791d60d8156c6e37361542683,unit02_section_2_3.mp3
+unit03_unit03_landing,3: Fractional Distillation,29,29,29,1,2,141,1056429,66.0,033a9cefd4d29b8a76113facf374fd350b16e245066a2f04ba3138fb5cdee4d0,unit03_unit03_landing.mp3
+unit03_section_3_1,3.1: Fractional Distillation - Experiment,30,30,30,1,4,367,2267565,141.7,c7f1a676c5872e1a223c03077c2d78edf4ce2cdc8b5fe654046122ad3ec5dfe6,unit03_section_3_1.mp3
+unit03_section_3_2,3.2: Fractional Distillation - Pre-lab,31,31,31,1,1,78,536493,33.5,5d6826440f01ec846cdf31ded7d311fdc8c0a782cb12b5672cdd8cd6d01feb0f,unit03_section_3_2.mp3
+unit03_section_3_3,3.3: Fractional Distillation - Data and Report,32,32,32,1,2,152,1011501,63.19,21be088c8aab49f06841ada61503c96f17fffd2979f199c3cab74adc07609a2e,unit03_section_3_3.mp3
+unit04_unit04_landing,4: Extraction,33,33,33,1,3,275,1872813,117.02,15b4046e975d25f376b3faeb7f367f81feae968dadb89b4c80037d45e238c33c,unit04_unit04_landing.mp3
+unit04_section_4_1,4.1: Extraction - Experiment,34-35,34,35,2,7,721,4749741,296.83,698e799632a1dd8c3417fbc5f6a52711dceaef42ee362d1393a278331f3ad0b9,unit04_section_4_1.mp3
+unit04_section_4_2,4.2: Extraction - Pre-lab,36,36,36,1,2,157,963501,60.19,09fe27214b0cf75a3a770a7bada7614daa135798db5c97285ca8ee567415a56c,unit04_section_4_2.mp3
+unit04_section_4_3,4.3: Extraction - Data and Report,37-38,37,38,2,3,275,1844013,115.22,01e894ba3a83f31f932274195aac8da8efc4668615901de7db6dbc37303a0f2e,unit04_section_4_3.mp3
+unit05_unit05_landing,5: Thin-Layer Chromatography (TLC),39-41,39,41,3,10,1108,6511533,406.94,88265291e8b016f969e76bccd469edd4bd924865b3ce916e8add4eb1d0938f78,unit05_unit05_landing.mp3
+unit05_section_5_1,5.1: Thin-Layer Chromatography - Experiment,42,42,42,1,4,340,2228781,139.27,870a0018d8e0e7a057da0df5832eea2cc0c7f8932c9371479e536d44bb3cb3d5,unit05_section_5_1.mp3
+unit05_section_5_2,5.2: Thin-Layer Chromatography - Pre-lab,43,43,43,1,3,330,1799085,112.42,b25f66e47395546c515214880e1adcb3f6975aa31ed8f3398f2ee1416d3b64c7,unit05_section_5_2.mp3
+unit05_section_5_3,5.3: Thin-Layer Chromatography - Data and Report,44-45,44,45,2,2,176,1285293,80.3,05aa5122c3a81fc059aba571b231ec7bfa67b5b9c595174a7ae4580f34df77fd,unit05_section_5_3.mp3
+unit06_unit06_landing,6: Column Chromatography,46,46,46,1,1,58,417453,26.06,3c4d5780a4de45d73ae3403bd31e57504646c98e1bf5e16aae56f42b887bcf0b,unit06_unit06_landing.mp3
+unit06_section_6_1,6.1: Column Chromatography - Experiment,47,47,47,1,1,32,284589,17.76,834f16a2415d6a98f5e592389dd18b81a8a26055326ac2005a76c207fef00269,unit06_section_6_1.mp3
+unit06_section_6_2,6.2: Column Chromatography - Pre-lab,48,48,48,1,1,36,271917,16.97,74936f3fea57e98769b4a4db966e67a011b5f8482407c22f987ac1f9819bb5b7,unit06_section_6_2.mp3
+unit06_section_6_3,6.3: Column Chromatography - Data and Report,49,49,49,1,1,40,294573,18.38,a7a2903999b565456a1b7266ec103a2585dfc6cba9007dc003df60c4d05305c4,unit06_section_6_3.mp3
+unit07_unit07_landing,7: Stereochemistry,50,50,50,1,3,247,1585965,99.1,d7ca94ec7f4be23aa76f71159f35db59086ba09281d1ab47fe1b4a3c3ff8f457,unit07_unit07_landing.mp3
+unit07_section_7_1,7.1: Stereochemistry - Experiment,51,51,51,1,2,165,1051437,65.69,937d08f15719988bb91c6ef7da8936792823ffff04b1d7f636ba95a649f74271,unit07_section_7_1.mp3
+unit07_section_7_2,7.2: Stereochemistry - Pre-lab,52-53,52,53,2,5,453,2512173,156.98,bf9ad937d9b369be4cb3c849426fb818acf476abeff381be58401e9b85869f21,unit07_section_7_2.mp3
+unit07_section_7_3,7.3: Stereochemistry - Data and Report,54-55,54,55,2,9,893,5129901,320.59,5748bd140e18813e755601a8a5ff23a939adf986e80127dc4726c6055e1ca33b,unit07_section_7_3.mp3
+unit08_unit08_landing,8: Gas Chromatography,56,56,56,1,1,58,405933,25.34,301b49b7f87ad9abf0f7422e51cdaabdfe928023ebd3c5999616d8c3b31c0116,unit08_unit08_landing.mp3
+unit08_section_8_1,8.1: Gas Chromatography - Experiment,57,57,57,1,1,32,276141,17.23,127c70bffb89e033f97199089fdd03db1ec9d927b10df9a8d5c147fb48850aaf,unit08_section_8_1.mp3
+unit08_section_8_2,8.2: Gas Chromatography - Pre-lab,58,58,58,1,1,36,266541,16.63,c905739735522b45783173e674a3300083b15880d6748cacc6646bd2bbb4eace,unit08_section_8_2.mp3
+unit08_section_8_3,8.3: Gas Chromatography - Data and Report,59,59,59,1,1,40,291117,18.17,b8639155a4c37a0314dd5fe911d41611ed09ee4f06b7934ceab754b6914cdca1,unit08_section_8_3.mp3
+unit09_unit09_landing,9: Polarimetry,60,60,60,1,1,54,368301,22.99,43b61fe0f8baac7874fa6cdc0c5d81098320f834f0edf544133214629761c375,unit09_unit09_landing.mp3
+unit09_section_9_1,9.1: Polarimetry - Experiment,61,61,61,1,1,31,262317,16.37,8ae006c9801c8d9bf21f5a4a3882b82fbd5165ae25fd50baa48e2ab577614423,unit09_section_9_1.mp3
+unit09_section_9_2,9.2: Polarimetry - Pre-lab,62,62,62,1,1,37,265389,16.56,419705f00c88903f4c011dd01fe166f99bf7e9d106f785559c181da0d8ce8c41,unit09_section_9_2.mp3
+unit09_section_9_3,9.3: Polarimetry - Data and Report,63,63,63,1,1,39,284205,17.74,990fca8ee5f1c42f2710d1ea6110eb275fa4acd8da9b1f618c988bd666c404f9,unit09_section_9_3.mp3
+unit10_unit10_landing,10: Synthesis of 1-bromobutane,64,64,64,1,3,274,1614765,100.9,a8fb11d8af6c4cc33343725b51845682dd5aeecab8f944e789d8197bfb53be2e,unit10_unit10_landing.mp3
+unit10_section_10_1,10.1: Synthesis of 1-bromobutane - Experiment,65-66,65,66,2,6,642,3547437,221.69,1eaa9e66fc072319960ba90665b47d80b4c30d44d5057c3897deebb8df6bc09d,unit10_section_10_1.mp3
+unit10_section_10_2,10.2: Synthesis of 1-bromobutane - Pre-lab,67,67,67,1,2,149,1133229,70.8,a3bfa6e1730b05b1f6fe4c4dda447ee7e4e4953cfc8add9ee951a899e784f151,unit10_section_10_2.mp3
+unit10_section_10_3,10.3: Synthesis of 1-bromobutane - Data and Report,68,68,68,1,3,288,1886637,117.89,8dddbbf4f6a16428d66048b1844ab190136896704fe37d7d880ffe2bed3bbb42,unit10_section_10_3.mp3
+unit11_unit11_landing,11: Synthesis of t-Butyl Chloride,69,69,69,1,3,236,1393581,87.07,e937c76911a919890a4679fc34eb31cf6f96fd4dcb5a9429c4d881fc44cbe5ee,unit11_unit11_landing.mp3
+unit11_section_11_1,11.1: Synthesis of t-Butyl Chloride - Experiment,70-71,70,71,2,7,646,3569709,223.08,b984382646944e63c11138164f60bc85cd4cde3eb3b1ac8dad37499b77a6012f,unit11_section_11_1.mp3
+unit11_section_11_2,11.2: Synthesis of t-Butyl Chloride - Pre-lab,72-73,72,73,2,1,113,704685,44.02,334d7e9a47fc4ecbaccea8fa23ae0c4af488e1b6d9cbdc00d7628197f610397a,unit11_section_11_2.mp3
+unit11_section_11_3,11.3: Synthesis of t-Butyl Chloride - Data and Report,74-76,74,76,3,2,208,1312173,81.98,6d3c933eb8b2e65a2f06ae627dcc482d2cbe1a8b643799a28e83607ded225101,unit11_section_11_3.mp3
+unit12_unit12_landing,12: Synthesis of Cyclohexene,77,77,77,1,4,412,2406189,150.36,d8f8681243a3fea5f81a51e3fd9371c98c66c53311f62e66cf03d9c68ada7105,unit12_unit12_landing.mp3
+unit12_section_12_1,12.1: Synthesis of Cyclohexene - Experiment,78-79,78,79,2,6,597,3302061,206.35,e2451ac5bcd7480b27923ff399dc2ce970059eb2f0507b0c4514d0d0a02288d8,unit12_section_12_1.mp3
+unit12_section_12_2,12.2: Synthesis of Cyclohexene - Pre-lab,80-81,80,81,2,2,123,809517,50.57,bd375bfeabef90a51192e590478d6ac0b13131733425502fa004e9fc5ed49331,unit12_section_12_2.mp3
+unit12_section_12_3,12.3: Synthesis of Cyclohexene - Data and Report,82-83,82,83,2,2,180,1141677,71.33,513b929c4111f9471b95476abd44e73e3e8595848f88e399396a3339cb078b1b,unit12_section_12_3.mp3
+appendix13_appendix_13,13: Appendix,84,84,84,1,1,29,239661,14.95,9aea6eca8bbd588c13fab36c34952255b07a63bdb6bcaa8116bfec561f23548f,appendix13_appendix_13.mp3
+backmatter_index,Index,85,85,85,1,3,256,1995693,124.7,1ae18c4754442ccc46de4e6d14db7b5277a7e8506679c53f28d2ab3755f128ec,backmatter_index.mp3
+backmatter_glossary,Glossary,86,86,86,1,1,35,265389,16.56,ad77fbd173220c9496ffbd2ebf332e7dfb7964c133aecf6b6a80737ce1dbd521,backmatter_glossary.mp3
+backmatter_detailed_licensing,Detailed Licensing,87-88,87,88,2,6,610,3792045,236.98,b0535c06ed52e764edc6e8bb63d60940fdc7f0e006f65134dc352ee86cc2e247,backmatter_detailed_licensing.mp3
